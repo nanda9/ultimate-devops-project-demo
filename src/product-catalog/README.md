@@ -1,7 +1,7 @@
 # Product Catalog Service
-
+#####
 When this service is run the output should be similar to the following
-
+#####
 ```
 INFO[0000] Loaded 10 products                           
 INFO[0000] Product Catalog gRPC server started on port: 8088 
