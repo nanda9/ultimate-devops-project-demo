@@ -31,7 +31,7 @@ spec:
       serviceAccountName: opentelemetry-demo
       containers:
         - name: productcatalogservice
-          image: nandadocker23/product-catalog:52450430586
+          image: nandadocker23/product-catalog:52450964324
           imagePullPolicy: IfNotPresent
           ports:
             
