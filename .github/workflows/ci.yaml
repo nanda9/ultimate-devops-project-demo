@@ -37,21 +37,21 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-        - name: checkout code
-          uses: actions/checkout@v4
-        
-        - name: Setup Go 1.22
-          uses: actions/setup-go@v2
-          with:
-           go-version: 1.22
-        
-        - name: Run golangci-lint
-          uses: golangci/golangci-lint-action@v6
-          with:
-            version: v1.55.2
-            run: golangci-lint run
-            working-directory: src/product-catalog
+          - name: Checkout code
+            uses: actions/checkout@v4
 
+          - name: Setup Go 1.22
+            uses: actions/setup-go@v5
+            with:
+              go-version: '1.22.x'
+
+          - name: Run golangci-lint
+            uses: golangci/golangci-lint-action@v6
+            with:
+              version: v1.64.8
+              working-directory: src/product-catalog
+              args: --timeout=5m ./...
+    
     docker:
         runs-on: ubuntu-latest
 
